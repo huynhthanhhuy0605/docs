@@ -106,6 +106,45 @@
             }
           },
           {
+            "group": "Glass Maker",
+            "pages": [
+              "glass-maker/what-is-glass-maker",
+              "glass-maker/glass-maker-complete-guide",
+              "glass-maker/how-to-make-glass-text-effect-in-canva"
+            ],
+            "primary": {
+              "type": "button",
+              "label": "Open Glass Maker",
+              "href": "https://qrdynamic.xyz/glassmaker-in-canva"
+            }
+          },
+          {
+            "group": "Image Merge",
+            "pages": [
+              "image-merge/what-is-image-merge",
+              "image-merge/image-merge-complete-guide",
+              "image-merge/how-to-blend-two-images-in-canva"
+            ],
+            "primary": {
+              "type": "button",
+              "label": "Open Image Merge",
+              "href": "https://qrdynamic.xyz/imagemerge-in-canva"
+            }
+          },
+          {
+            "group": "Animated Overlays",
+            "pages": [
+              "animated-overlays/what-is-animated-overlays",
+              "animated-overlays/animated-overlays-complete-guide",
+              "animated-overlays/how-to-add-snow-effect-in-canva"
+            ],
+            "primary": {
+              "type": "button",
+              "label": "Get Animated Overlays",
+              "href": "https://www.qrdynamic.xyz/animated-overlays-canva"
+            }
+          },
+          {
             "group": "Guides",
             "pages": [
               "guides/best-canva-apps-for-frames"
