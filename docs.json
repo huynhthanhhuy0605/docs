@@ -245,17 +245,18 @@
   },
   "contextual": {
     "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
-    ]
+     "copy",
+     "view",
+     "chatgpt",
+     "claude",
+     "perplexity",
+     "mcp",
+     "cursor",
+     "vscode"
+   ]
   },
-  "footer": {},
+  "footer": {
+  },
   "integrations": {
     "ga4": {
       "measurementId": "G-RJVTBLWXL5"
