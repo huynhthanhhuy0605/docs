@@ -1,0 +1,102 @@
+---
+title: "What is MockupPress?"
+description: "MockupPress is a free web app that turns any product photo into realistic mockups and renders your designs in bulk, right in your browser. No PSD, no Photoshop. Open beta."
+keywords: ['mockuppress', 'mockup generator', 'bulk mockup generator', 'mockup without photoshop', 'print on demand mockup']
+---
+
+<Info>
+MockupPress is in **open beta** and free to use in your browser, with no limit on renders.
+</Info>
+
+**MockupPress** makes product mockups from an ordinary photo. Drop a photo of a blank product, drag one box around where the design will print, and MockupPress cuts out the product, follows its shape, and measures the real lighting and fabric folds from the photo. Save it as a template, then render every design on every template in one run and download a ZIP.
+
+No PSD files, no smart objects, no Photoshop. It's built for print-on-demand sellers and designers on Etsy, Printful, Printify, Redbubble, Amazon Merch and Shopify who need listing photos for many designs.
+
+<Card title="Open MockupPress" icon="shirt" href="https://mockuppress.qrdyai.com" horizontal>
+Free during open beta. Runs in your browser.
+</Card>
+
+## How it works
+
+<Steps>
+<Step title="Drop a product photo">
+Drag a photo of your blank product onto the **Photos** page. JPG, PNG and WebP work. Dropping one photo opens the template editor straight away; dropping several keeps them in a list so you can open each one.
+</Step>
+
+<Step title="Drag a box around where the design will print">
+Draw one box over the print area. In about a second, MockupPress cuts the product out of the background, snaps to its edges, picks the surface type (**Flat**, **Cylinder** for mugs and hats, or **Coons patch** for draped fabric and pillows), and measures highlights, shadows and folds. A live preview shows a grid pattern, a color sample, or your own design.
+</Step>
+
+<Step title="Fix it if needed, then Save">
+Need to correct something? **Edit** has three tools:
+
+- **Grid**: drag grid points to hug the product's edge.
+- **Add / Subtract brush**: paint to add or remove print area (for example a hand or a mug handle).
+- **Highlights / Shadows / Edge**: two lighting sliders and one slider to grow or shrink the print area by a few pixels.
+
+**Add area** adds a second print area, for a shirt back or a set of three prints. Press **Save**: the template takes the photo's file name, and you can rename it later on the **Templates** page.
+</Step>
+
+<Step title="Render in bulk">
+On the **Bulk** page, select one or more templates and drop in your designs (PNG or JPG; transparent PNGs look best). MockupPress renders every design on every template in one run. Download everything as a **ZIP**, or save it straight to a folder on your computer (Chrome and Edge).
+</Step>
+</Steps>
+
+## Bulk options
+
+Under **File names, format, advanced** on the Bulk page:
+
+| Option | What it does |
+|---|---|
+| File name pattern | Tokens `{design}` `{template}` `{color}` `{nn}` `{i}`. A `/` creates a folder, so one folder can be one listing |
+| Format | JPEG (small, good for Etsy, with a quality setting) or PNG (lossless) |
+| Max long edge | Same as template, 1536, 1200 or 1000 px |
+| Design fit | From saved template, Fit inside, Cover (crop), Fit width, or Stretch |
+| Contrast guard | Flags dark-on-dark or light-on-light combinations in `manifest.csv`, or skips them |
+| Set mode | Multi-area templates take consecutive designs: designs 1, 2, 3 go into areas 1, 2, 3 |
+
+Design pairs named `name_light` and `name_dark` are picked automatically for light and dark products. The ZIP includes a `manifest.csv` listing every file.
+
+## Your files stay on your device
+
+Making templates and rendering in your browser runs entirely on your computer with WebGL2. Your photos, templates and designs are stored in your browser and are never uploaded. Only templates you choose to sync to your account (for [MCP](/mockuppress/mockuppress-mcp)) and designs you send through MCP go to the server.
+
+## Good to know
+
+- **Bring your own photos.** MockupPress has no built-in mockup library. Use photos of the exact blanks you sell, supplier photos, or stock photos you have the rights to.
+- **One color per photo.** It doesn't recolor products. For several colors, use one photo per color.
+- **Output size** is up to 1536 px on the long edge.
+- **Browser data.** Templates and designs live in this browser. Clearing browser data or switching computers removes them.
+- **Needs a modern browser with WebGL2**, such as Chrome, Edge, Firefox or Safari. It works best on desktop.
+- **Auto isn't perfect.** Busy photos (hands in the way, cluttered backgrounds, steep angles) may need a few Edit strokes.
+- **No watermark** on any mockup.
+
+## Accounts and credits
+
+You don't need an account to make templates or render in your browser. Signing in with your Qrdy account is optional and adds:
+
+- **Synced templates** (up to 10) for use with AI agents
+- **API keys** for the MockupPress MCP server
+- **50 free credits** for new accounts, used only by MCP renders (1 credit per image)
+
+See [MockupPress MCP](/mockuppress/mockuppress-mcp).
+
+## Frequently asked questions
+
+<AccordionGroup>
+<Accordion title="Is MockupPress free?">
+Yes. It's free during open beta, with no account needed and no limit on renders in your browser.
+</Accordion>
+
+<Accordion title="Do I need a PSD or Photoshop?">
+No. MockupPress works from an ordinary product photo. You mark the print area with one box and the app builds the warp and lighting from the photo.
+</Accordion>
+
+<Accordion title="Which products work?">
+Any photo with a visible print area: t-shirts, hoodies, sweatshirts, tank tops, mugs, tumblers, posters, framed prints, canvases, tote bags, pillows, phone cases, hats, stickers, cards and blankets.
+</Accordion>
+
+<Accordion title="Is MockupPress a Canva app?">
+No. MockupPress is a web app that runs in your browser.
+</Accordion>
+</AccordionGroup>

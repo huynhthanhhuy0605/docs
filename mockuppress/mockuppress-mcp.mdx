@@ -1,0 +1,71 @@
+---
+title: "MockupPress MCP: Render Mockups From Your AI Agent"
+description: "Let Claude Code, Cursor or any MCP client render mockups from your synced MockupPress templates. Setup, tools, credits and limits."
+keywords: ['mockuppress mcp', 'mockup mcp server', 'claude code mockup', 'ai agent mockup generator']
+---
+
+The MockupPress MCP server lets an AI agent, such as Claude Code or Cursor, render mockups from your own MockupPress templates. Using MockupPress in your browser stays free and needs no account. MCP renders run on the server and use credits.
+
+## Set it up
+
+<Steps>
+<Step title="Sign in">
+Open the **Account** page in [MockupPress](https://mockuppress.qrdyai.com/account) and sign in with your Qrdy account. New accounts get **50 free credits**.
+</Step>
+
+<Step title="Sync your templates">
+On the **Templates** page, press **Sync to account** on each template you want your agent to use. You can sync up to 10 templates, and unsync them on the Account page.
+</Step>
+
+<Step title="Create an API key">
+On the Account page, under **API keys**, create a key. It starts with `mp_live_` and is shown only once, so copy it somewhere safe. You can have up to 5 keys and revoke any of them.
+</Step>
+
+<Step title="Connect your MCP client">
+The **Connect MCP** section on the Account page has instructions. For Claude Code:
+
+```bash
+claude mcp add --transport http mockuppress https://mockuppress.qrdyai.com/api/mcp --header "Authorization: Bearer mp_live_…"
+```
+
+For other clients, use the endpoint `https://mockuppress.qrdyai.com/api/mcp` (Streamable HTTP) with the header `Authorization: Bearer <your key>`.
+</Step>
+</Steps>
+
+## Tools
+
+| Tool | What it does | Cost |
+|---|---|---|
+| `get_account` | Shows your account and credit balance | Free |
+| `list_templates` | Lists your synced templates | Free |
+| `render_mockup` | Renders a design on a template | 1 credit per image |
+| `bulk_render` | Renders designs on templates in one call, up to 20 images | 1 credit per image |
+
+Credits are taken after an image renders.
+
+## Sending designs
+
+Pass a design as a public image URL (https, up to 10 MB and 24 MP) or as base64 (up to 2 MB). Results come back with a preview image in the reply (JPEG up to 1024 px) and a link to the full file (up to 1536 px). **Result links last 7 days**, then they're deleted.
+
+## Limits
+
+- Renders only from templates you've synced. Templates can't be created through MCP; make them in the browser first.
+- Up to 20 images per call and 30 requests per minute per key.
+- Works with MCP clients that accept an API key header, such as Claude Code and Cursor. There's no Claude.ai web connector yet.
+- No watermark on MCP renders.
+
+## Frequently asked questions
+
+<AccordionGroup>
+<Accordion title="Do browser renders use credits?">
+No. Only MCP renders on the server use credits. Rendering in your browser is free and unlimited during open beta.
+</Accordion>
+
+<Accordion title="Can I buy more credits?">
+Not yet. There are no paid plans or credit packs at the moment.
+</Accordion>
+
+<Accordion title="Are my templates private?">
+Synced templates are stored with your account so the server can render them. Templates you don't sync stay only in your browser.
+</Accordion>
+</AccordionGroup>

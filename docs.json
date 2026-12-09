@@ -53,6 +53,18 @@
             }
           },
           {
+            "group": "AI Frames",
+            "pages": [
+              "ai-frames/what-is-ai-frames",
+              "ai-frames/ai-frames-mcp"
+            ],
+            "primary": {
+              "type": "button",
+              "label": "Open AI Frames",
+              "href": "https://qrdynamic.xyz/aiframe-in-canva"
+            }
+          },
+          {
             "group": "NoteMe",
             "pages": [
               "noteme/what-is-noteme",
@@ -124,7 +136,8 @@
             "pages": [
               "image-merge/what-is-image-merge",
               "image-merge/image-merge-complete-guide",
-              "image-merge/how-to-blend-two-images-in-canva"
+              "image-merge/how-to-blend-two-images-in-canva",
+              "image-merge/how-to-make-a-clipping-mask-in-canva"
             ],
             "primary": {
               "type": "button",
@@ -148,7 +161,8 @@
           {
             "group": "Guides",
             "pages": [
-              "guides/best-canva-apps-for-frames"
+              "guides/best-canva-apps-for-frames",
+              "guides/how-to-make-a-photo-christmas-card-in-canva"
             ]
           }
         ]
@@ -213,6 +227,24 @@
               "type": "button",
               "label": "Open QrdyCraft",
               "href": "https://qrdyai.com/craft"
+            }
+          }
+        ]
+      },
+      {
+        "product": "MockupPress",
+        "icon": "shirt",
+        "groups": [
+          {
+            "group": "MockupPress",
+            "pages": [
+              "mockuppress/what-is-mockuppress",
+              "mockuppress/mockuppress-mcp"
+            ],
+            "primary": {
+              "type": "button",
+              "label": "Open MockupPress",
+              "href": "https://mockuppress.qrdyai.com"
             }
           }
         ]
