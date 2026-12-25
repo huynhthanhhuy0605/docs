@@ -4,15 +4,17 @@
 
 ## About Image to Frames
 
-Image to Frames is a Canva app that instantly converts any image (PNG, JPG, or SVG) into a custom frame. Users can convert images with one click, browse 40,000+ premium frames and growing, or create their own custom frames. Perfect for social media posts, map art, text to frames, double exposure effects, and more.
+Image to Frames is a Canva app that instantly converts any image (PNG, JPG, or SVG) into a custom frame. Users can convert images with one click, add 200+ ready-made frames from the Frame Library, build text, burst and bento frames in the Frame Store, or ask an AI assistant for a frame through Image to Frames MCP (beta). Perfect for social media posts, map art, text to frames, double exposure effects, and more.
 
 **Key Features:**
 - One-click image to frame conversion
-- Access to 40,000+ premium frames and growing
-- Three ways to use: tap image in Canva, upload file, or import from frame library
+- Gallery tab in the Canva app keeps the 50 newest frames; frames added from SVG files are not saved there
+- Frame Library: 200+ ready-made frames in 19 themes, added to the Gallery in one click (no download)
+- Frame Store tools: Text to frames, Burst frames, Bento frames, Remove background
+- Image to Frames MCP (beta): make frames from Claude, ChatGPT, Cursor or VS Code, up to 50 a day
 - Fully automatic conversion - no manual editing needed
 - Supports PNG, SVG, and JPG formats
-- Pro subscription required for all features
+- Paid plans: Lite, Pro, Team. The 1-day free trial covers image conversion in the Canva app, not the Frame Store tools, Frame Library adds or MCP
 
 ## Main Documentation Pages
 
@@ -23,11 +25,15 @@ Image to Frames is a Canva app that instantly converts any image (PNG, JPG, or S
 - /image-to-frames/how-to-add-photo-to-frame-canva : Step-by-step guide to add a photo to a frame in Canva on desktop and mobile, add borders, fix frames not working, and create custom frames
 
 ### Using Frames
-- /image-to-frames/using-frame-library : Browse and download from 40,000+ premium frames and growing. Search by tags and import frames into Canva
-- /image-to-frames/using-frames-in-canva : Complete guide to using frames in Canva designs. Import frames, add images, and create professional designs
+- /image-to-frames/using-frame-library : Browse 200+ ready-made frames by theme and add them to the Gallery in one click
+- /image-to-frames/using-frames-in-canva : Complete guide to using frames in Canva designs. Add frames from the Gallery, fill them with photos, use SVG frame files
+- /image-to-frames/gallery : Use, reorder and delete frames in the Gallery; 50-frame limit
+- /image-to-frames/image-to-frames-mcp : Connect Claude, ChatGPT, Cursor or VS Code and ask for frames in the chat (beta, paid plans)
+- /image-to-frames/burst-and-bento-frames : Make scattered burst frames and bento photo grids in the Frame Store
+- /image-to-frames/text-to-frames-in-the-frame-store : Turn text into a frame with a Google Font or your own font file
 
 ### Advanced Topics
-- /image-to-frames/pro-features : Pro subscription benefits including unlimited conversions, premium frame library access, and all future features
+- /image-to-frames/pro-features : What Lite, Pro and Team include, what the free trial covers, and what "Pro members only" means
 - /image-to-frames/free-for-students-redeem-code : How students and teachers redeem a student code to unlock Image to Frames Pro for free (open in Canva, Free for students & teachers, enter code at checkout)
 - /image-to-frames/use-cases : Creative use cases including text to frames, map art, social media posts, double exposure effects, puzzle games
 - /image-to-frames/faq : Frequently asked questions about Pro subscription, free trial, features, Canva integration, and troubleshooting
@@ -56,18 +62,18 @@ Image to Frames is a Canva app that instantly converts any image (PNG, JPG, or S
 ## Important Information
 
 **Pro Subscription:**
-- Annual subscription required (free users cannot access any features)
-- Includes unlimited conversions, 40,000+ premium frames and growing, all future updates
+- Making frames requires a paid plan or the free trial; anyone can browse the Frame Store
+- Pro includes unlimited conversions, the Frame Library, Frame Store tools and MCP; Lite has 10 conversions a day in the Canva app
 - Students and teachers can get free 1-year Pro subscription at https://qrdyai.com/studentpack
 
 **How to Use:**
 1. Install Image to Frames app in Canva
-2. Choose method: tap image in design, upload file, or import from library
-3. Click convert - fully automatic
-4. Use frame in Canva design
+2. Choose method: tap image in design, upload file, or export the whole design
+3. Click "Add frame to design" - fully automatic
+4. Drag a photo into the frame. Reuse frames from the Gallery tab
 
 **Important Notes:**
-- Frames downloaded from library must be imported into Image to Frames app in Canva (not just uploaded as regular file)
+- An SVG frame file must be added through the app's Create tab (not uploaded to Canva as a regular file)
 - Supports PNG, SVG, and JPG formats
 - Conversion is fully automatic - no manual tracing or editing needed
 
